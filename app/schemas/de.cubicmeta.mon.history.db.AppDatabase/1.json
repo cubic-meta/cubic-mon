@@ -1,0 +1,74 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "c95d84da87ec71afbe2bfcca42ad63fc",
+    "entities": [
+      {
+        "tableName": "bucket",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`tier` INTEGER NOT NULL, `start_ms` INTEGER NOT NULL, `rx_mobile` INTEGER NOT NULL, `tx_mobile` INTEGER NOT NULL, `rx_other` INTEGER NOT NULL, `tx_other` INTEGER NOT NULL, `peak_rx_bps` INTEGER NOT NULL, `peak_tx_bps` INTEGER NOT NULL, PRIMARY KEY(`tier`, `start_ms`))",
+        "fields": [
+          {
+            "fieldPath": "tier",
+            "columnName": "tier",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startMs",
+            "columnName": "start_ms",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rxMobile",
+            "columnName": "rx_mobile",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "txMobile",
+            "columnName": "tx_mobile",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rxOther",
+            "columnName": "rx_other",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "txOther",
+            "columnName": "tx_other",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "peakRxBps",
+            "columnName": "peak_rx_bps",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "peakTxBps",
+            "columnName": "peak_tx_bps",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "tier",
+            "start_ms"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'c95d84da87ec71afbe2bfcca42ad63fc')"
+    ]
+  }
+}

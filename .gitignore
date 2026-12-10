@@ -1,0 +1,22 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+.kotlin
+/dist
+
+# Release signing material — never in the repo (see keystore.properties.example).
+keystore.properties
+*.keystore
+*.jks
+
+# The Android SDK a CI job installs inside the checkout.
+/.android-sdk
+
+# Downloaded release artifacts (local only).
+/_release-*

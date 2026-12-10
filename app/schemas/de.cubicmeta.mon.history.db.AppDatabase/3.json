@@ -1,0 +1,117 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 3,
+    "identityHash": "f4599d6984b33e3fe6588994af2978fa",
+    "entities": [
+      {
+        "tableName": "bucket",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`tier` INTEGER NOT NULL, `start_ms` INTEGER NOT NULL, `rx_mobile` INTEGER NOT NULL, `tx_mobile` INTEGER NOT NULL, `rx_other` INTEGER NOT NULL, `tx_other` INTEGER NOT NULL, `peak_rx_bps` INTEGER NOT NULL, `peak_tx_bps` INTEGER NOT NULL, PRIMARY KEY(`tier`, `start_ms`))",
+        "fields": [
+          {
+            "fieldPath": "tier",
+            "columnName": "tier",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startMs",
+            "columnName": "start_ms",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rxMobile",
+            "columnName": "rx_mobile",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "txMobile",
+            "columnName": "tx_mobile",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rxOther",
+            "columnName": "rx_other",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "txOther",
+            "columnName": "tx_other",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "peakRxBps",
+            "columnName": "peak_rx_bps",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "peakTxBps",
+            "columnName": "peak_tx_bps",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "tier",
+            "start_ms"
+          ]
+        }
+      },
+      {
+        "tableName": "gauge_bucket",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`tier` INTEGER NOT NULL, `start_ms` INTEGER NOT NULL, `mem_weighted_kb_ms` INTEGER NOT NULL, `mem_weight_ms` INTEGER NOT NULL, `mem_peak_kb` INTEGER NOT NULL, PRIMARY KEY(`tier`, `start_ms`))",
+        "fields": [
+          {
+            "fieldPath": "tier",
+            "columnName": "tier",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startMs",
+            "columnName": "start_ms",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "memWeightedKbMs",
+            "columnName": "mem_weighted_kb_ms",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "memWeightMs",
+            "columnName": "mem_weight_ms",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "memPeakKb",
+            "columnName": "mem_peak_kb",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "tier",
+            "start_ms"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'f4599d6984b33e3fe6588994af2978fa')"
+    ]
+  }
+}

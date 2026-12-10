@@ -1,0 +1,7 @@
+<resources>
+    <!-- The window behind Compose, seen for a moment at launch; its background matches the
+         Compose background (ui/theme/Theme.kt). The night variant lives in values-night. -->
+    <style name="Theme.Mon" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+    </style>
+</resources>

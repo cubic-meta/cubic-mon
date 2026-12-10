@@ -1,0 +1,27 @@
+cubic mon shows the current network speed, memory usage, battery level or CPU load as a number in the status bar and keeps a history of everything an app can measure without root.
+
+<b>Status bar and notification</b>
+• A status bar icon that is redrawn every second with the value you pick: network speed, memory or battery percentage, battery current or CPU frequency share
+• Up to two live values in the notification title, today's data totals in its text
+
+<b>Pages</b>
+• Overview: one card per area with its key live values
+• Network: download and upload split into Wi-Fi/LAN and mobile, signal strength, link speed, per-app traffic, data budgets with warnings, an optional latency probe and a manual speed test
+• Battery: level, current, temperature, voltage, drain per hour, screen-on time
+• CPU: frequency share, per-cluster frequencies, thermal status and headroom
+• Memory: live usage and a stacked history by category
+• Bluetooth: state, connected devices and their battery levels
+• History charts for every value, from the last minutes to months
+
+<b>More</b>
+• Threshold alarms for the indicators
+• Export and import of the whole history as a file
+• Light and dark theme, start after boot
+
+<b>Privacy</b>
+Everything the app measures stays on the phone. There are no ads, no trackers and no account. The app contacts a server only for the speed test (the LibreSpeed server list when you pick a server, then the test against LibreSpeed or a provider you set up yourself) and for the latency probe, which is off by default.
+
+<b>Permissions</b>
+All optional. Usage access is only needed for per-app traffic, Bluetooth access only for the Bluetooth page. The location permission is only needed if you want speed test results to show the name of the Wi-Fi (Android ties the name to it); the app never reads your position.
+
+Made by cubic meta: https://cubicmeta.de

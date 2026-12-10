@@ -1,0 +1,1 @@
+Network speed, memory, battery and CPU in the status bar, with history

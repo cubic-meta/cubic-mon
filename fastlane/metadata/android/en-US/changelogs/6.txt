@@ -1,0 +1,7 @@
+First public release.
+• Live value in the status bar: network speed, memory, battery or CPU
+• Pages for network, battery, CPU, memory and Bluetooth with history charts from minutes to months
+• Per-app traffic, data budgets, threshold alarms
+• Manual speed test with LibreSpeed or a provider you set up yourself
+• Export and import of the whole history
+• No ads, no trackers, no account; everything stays on the phone

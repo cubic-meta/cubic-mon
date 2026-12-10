@@ -1,0 +1,9 @@
+<resources>
+    <!-- Notification accent (NotificationFactory.setColor); the rest of the brand palette lives
+         in ui/theme/Theme.kt as Compose colors. -->
+    <color name="brand_teal">#00C4AA</color>
+    <!-- The launcher background. -->
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <!-- The window background at launch, equal to the Compose background; dark in values-night. -->
+    <color name="window_background">#FAFAFA</color>
+</resources>

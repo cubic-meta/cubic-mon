@@ -1,0 +1,7 @@
+Erste öffentliche Version.
+• Live-Wert in der Statusleiste: Netzwerkgeschwindigkeit, Speicher, Akku oder CPU
+• Seiten für Netzwerk, Akku, CPU, Speicher und Bluetooth mit Verlaufsdiagrammen von Minuten bis Monaten
+• Datenverbrauch pro App, Datenbudgets, Schwellenwert-Alarme
+• Manueller Speedtest mit LibreSpeed oder einem selbst eingerichteten Anbieter
+• Export und Import der gesamten Historie
+• Keine Werbung, keine Tracker, kein Konto; alles bleibt auf dem Gerät

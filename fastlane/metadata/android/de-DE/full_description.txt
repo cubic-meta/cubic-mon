@@ -1,0 +1,27 @@
+cubic mon zeigt die aktuelle Netzwerkgeschwindigkeit, die Speicherauslastung, den Akkustand oder die CPU-Last als Zahl in der Statusleiste und speichert den Verlauf von allem, was eine App ohne Root messen kann. Die Oberfläche der App ist derzeit englisch.
+
+<b>Statusleiste und Benachrichtigung</b>
+• Ein Symbol in der Statusleiste, das jede Sekunde mit dem gewählten Wert neu gezeichnet wird: Netzwerkgeschwindigkeit, Speicher oder Akku in Prozent, Akkustrom oder CPU-Frequenzanteil
+• Bis zu zwei Live-Werte im Titel der Benachrichtigung, das heutige Datenvolumen im Text
+
+<b>Seiten</b>
+• Übersicht: eine Karte pro Bereich mit den wichtigsten Live-Werten
+• Netzwerk: Download und Upload getrennt nach WLAN/LAN und Mobilfunk, Signalstärke, Verbindungsrate, Datenverbrauch pro App, Datenbudgets mit Warnungen, eine optionale Latenzmessung und ein manueller Speedtest
+• Akku: Stand, Strom, Temperatur, Spannung, Verbrauch pro Stunde, Bildschirmzeit
+• CPU: Frequenzanteil, Frequenzen pro Cluster, Thermalstatus und Reserve
+• Speicher: aktuelle Auslastung und gestapelter Verlauf nach Kategorie
+• Bluetooth: Zustand, verbundene Geräte und deren Akkustand
+• Verlaufsdiagramme für jeden Wert, von den letzten Minuten bis zu Monaten
+
+<b>Außerdem</b>
+• Schwellwert-Alarme für die Anzeigen
+• Export und Import des gesamten Verlaufs als Datei
+• Helles und dunkles Design, Start nach dem Hochfahren
+
+<b>Datenschutz</b>
+Alles, was die App misst, bleibt auf dem Gerät. Keine Werbung, keine Tracker, kein Konto. Die App kontaktiert nur für den Speedtest einen Server (die LibreSpeed-Serverliste bei der Serverwahl, dann der Test gegen LibreSpeed oder einen selbst eingerichteten Anbieter) und für die Latenzmessung, die standardmäßig aus ist.
+
+<b>Berechtigungen</b>
+Alle optional. Der Nutzungsdatenzugriff ist nur für den Datenverbrauch pro App nötig, der Bluetooth-Zugriff nur für die Bluetooth-Seite. Die Standort-Berechtigung ist nur nötig, wenn Speedtest-Ergebnisse den WLAN-Namen zeigen sollen (Android knüpft den Namen daran); die App liest nie deinen Standort.
+
+Erstellt von cubic meta: https://cubicmeta.de
